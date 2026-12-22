@@ -1,0 +1,61 @@
+{
+  "disclaimer": "試作版のブランド候補一覧です．公式の対象条件・対象外店舗を網羅していません．必ず公式情報で確認してください．",
+  "merchants": [
+    {
+      "brand": "セブン‐イレブン",
+      "aliases": [
+        "セブン‐イレブン",
+        "セブンイレブン",
+        "7-Eleven",
+        "7-ELEVEN"
+      ],
+      "olive": true,
+      "mufg": true
+    },
+    {
+      "brand": "ローソン",
+      "aliases": [
+        "ローソン",
+        "LAWSON"
+      ],
+      "olive": true,
+      "mufg": true
+    },
+    {
+      "brand": "マクドナルド",
+      "aliases": [
+        "マクドナルド",
+        "McDonald's"
+      ],
+      "olive": true,
+      "mufg": false
+    },
+    {
+      "brand": "吉野家",
+      "aliases": [
+        "吉野家",
+        "YOSHINOYA"
+      ],
+      "olive": true,
+      "mufg": false
+    },
+    {
+      "brand": "スシロー",
+      "aliases": [
+        "スシロー",
+        "あきんどスシロー"
+      ],
+      "olive": false,
+      "mufg": true
+    },
+    {
+      "brand": "くら寿司",
+      "aliases": [
+        "くら寿司",
+        "無添くら寿司"
+      ],
+      "olive": false,
+      "mufg": true
+    }
+  ]
+}
