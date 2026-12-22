@@ -1,5 +1,5 @@
 {
-  "disclaimer": "試作版のブランド候補一覧です．公式の対象条件・対象外店舗を網羅していません．必ず公式情報で確認してください．",
+  "notice": "ブランド照合用の初期データです．olive/mufgは旧試作版の対象候補を引き継いでいます．JAL/ANAの加盟店対象可否は店舗単位で未確認です．決済条件を公式加盟店ページで確認してから status を confirmed に変更してください．",
   "merchants": [
     {
       "brand": "セブン‐イレブン",
@@ -9,8 +9,24 @@
         "7-Eleven",
         "7-ELEVEN"
       ],
-      "olive": true,
-      "mufg": true
+      "programs": {
+        "olive": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "mufg": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "jal": {
+          "status": "unknown",
+          "note": "JALカード特約店の店舗別条件は未確認．"
+        },
+        "ana": {
+          "status": "unknown",
+          "note": "ANAカードマイルプラスの店舗別条件は未確認．"
+        }
+      }
     },
     {
       "brand": "ローソン",
@@ -18,17 +34,50 @@
         "ローソン",
         "LAWSON"
       ],
-      "olive": true,
-      "mufg": true
+      "programs": {
+        "olive": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "mufg": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "jal": {
+          "status": "unknown",
+          "note": "JALカード特約店の店舗別条件は未確認．"
+        },
+        "ana": {
+          "status": "unknown",
+          "note": "ANAカードマイルプラスの店舗別条件は未確認．"
+        }
+      }
     },
     {
       "brand": "マクドナルド",
       "aliases": [
         "マクドナルド",
+        "マック",
         "McDonald's"
       ],
-      "olive": true,
-      "mufg": false
+      "programs": {
+        "olive": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "mufg": {
+          "status": "not-listed",
+          "note": "旧試作版の対象対応表には未登録．"
+        },
+        "jal": {
+          "status": "unknown",
+          "note": "JALカード特約店の店舗別条件は未確認．"
+        },
+        "ana": {
+          "status": "unknown",
+          "note": "ANAカードマイルプラスの店舗別条件は未確認．"
+        }
+      }
     },
     {
       "brand": "吉野家",
@@ -36,8 +85,24 @@
         "吉野家",
         "YOSHINOYA"
       ],
-      "olive": true,
-      "mufg": false
+      "programs": {
+        "olive": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "mufg": {
+          "status": "not-listed",
+          "note": "旧試作版の対象対応表には未登録．"
+        },
+        "jal": {
+          "status": "unknown",
+          "note": "JALカード特約店の店舗別条件は未確認．"
+        },
+        "ana": {
+          "status": "unknown",
+          "note": "ANAカードマイルプラスの店舗別条件は未確認．"
+        }
+      }
     },
     {
       "brand": "スシロー",
@@ -45,8 +110,24 @@
         "スシロー",
         "あきんどスシロー"
       ],
-      "olive": false,
-      "mufg": true
+      "programs": {
+        "olive": {
+          "status": "not-listed",
+          "note": "旧試作版の対象対応表には未登録．"
+        },
+        "mufg": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "jal": {
+          "status": "unknown",
+          "note": "JALカード特約店の店舗別条件は未確認．"
+        },
+        "ana": {
+          "status": "unknown",
+          "note": "ANAカードマイルプラスの店舗別条件は未確認．"
+        }
+      }
     },
     {
       "brand": "くら寿司",
@@ -54,8 +135,24 @@
         "くら寿司",
         "無添くら寿司"
       ],
-      "olive": false,
-      "mufg": true
+      "programs": {
+        "olive": {
+          "status": "not-listed",
+          "note": "旧試作版の対象対応表には未登録．"
+        },
+        "mufg": {
+          "status": "candidate",
+          "note": "旧試作版から引き継いだ対象候補．対象サービス・決済条件の再確認が必要．"
+        },
+        "jal": {
+          "status": "unknown",
+          "note": "JALカード特約店の店舗別条件は未確認．"
+        },
+        "ana": {
+          "status": "unknown",
+          "note": "ANAカードマイルプラスの店舗別条件は未確認．"
+        }
+      }
     }
   ]
 }

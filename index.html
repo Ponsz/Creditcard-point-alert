@@ -3,47 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#13233f">
+  <meta name="theme-color" content="#14213d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Card Alert">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="apple-touch-icon" href="./icon.svg">
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <title>Card Point Alert</title>
 </head>
 <body>
-  <main class="app">
-    <header class="hero">
-      <div class="eyebrow">SMART PAYMENT ASSISTANT</div>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">LOCATION-BASED CARD ASSISTANT</div>
       <h1>Card Point Alert</h1>
-      <p>対象店舗に近づいたら，おすすめのカードをお知らせします．</p>
+      <p class="sub">対象店舗に近づいたら，所有カードの特典と決済条件をお知らせします．</p>
     </header>
 
-    <section class="card status-card">
-      <div class="status-head"><span id="dot" class="dot"></span><b id="status">停止中</b><span class="spacer"></span><span class="pill">接近 300m / 到着 100m</span></div>
-      <p id="message" class="muted">「位置情報を開始」を押してください．</p>
-      <div class="buttons">
-        <button id="start" class="primary">位置情報を開始</button>
-        <button id="stop" class="secondary" disabled>停止</button>
+    <section class="panel">
+      <div class="statusline"><span id="statusDot" class="dot"></span><strong id="status">停止中</strong></div>
+      <p id="detail" class="muted">位置情報の利用を開始してください．</p>
+      <div class="actions">
+        <button id="startBtn" class="primary">位置情報を開始</button>
+        <button id="stopBtn" class="secondary" disabled>停止</button>
       </div>
-      <p class="hint">このWeb版は，アプリを画面に表示している間のみ位置情報を監視します．</p>
+      <div class="small muted">検知距離：接近 300m ／ 到着 100m</div>
     </section>
 
-    <section class="card">
-      <div class="section-title"><h2>近くの対象店舗</h2><span id="updated" class="muted tiny"></span></div>
-      <p class="muted tiny">地図データ上の店舗名を，登録済みブランド一覧と照合します．データ未登録の店舗は表示されません．</p>
-      <div id="stores" class="stores"><div class="empty">位置情報を開始すると，周辺店舗を検索します．</div></div>
+    <section class="panel">
+      <h2>登録カード</h2>
+      <div id="ownedCards" class="cards"></div>
+      <p class="small muted">JALカード・ANAカードは一般カード／Visaとして登録しています．</p>
     </section>
 
-    <section class="card">
-      <h2>カード判定について</h2>
-      <div class="legend"><span class="badge olive">Olive対象候補</span><span class="badge mufg">三菱UFJ対象候補</span><span class="badge both">両方対象候補</span></div>
-      <p class="hint warning">重要：初期登録は動作確認用のサンプルです．対象ブランド・対象店舗・決済方法・還元率は変更されます．この試作版は還元を保証せず，決済前に各カード会社の公式条件を確認してください．</p>
-      <p class="hint">現在地の緯度・経度は周辺店舗検索サービス（Overpass API）に送信されます．カード番号や決済情報は取得しません．</p>
+    <section class="panel">
+      <h2>近くの対象店舗</h2>
+      <p class="muted small">OpenStreetMapに登録された店舗情報を検索します．店舗名の照合結果と特典条件の確認状況を表示します．</p>
+      <div id="storeList" class="storelist"><p class="muted">位置情報を開始すると表示されます．</p></div>
     </section>
-    <footer>Card Point Alert · 無料Web試作版</footer>
+
+    <section class="panel">
+      <h2>決済方法の判定ルール</h2>
+      <div id="generalRules"></div>
+      <p class="warning">重要：店舗ごとの特約店・マイルプラス対象可否は，加盟店ページや店舗条件によって異なります．「未確認」「対象候補」は特典適用を保証しません．支払い前に公式条件を確認してください．</p>
+      <p class="small muted">アプリを画面に表示している間だけ位置情報を監視します．画面を閉じたりバックグラウンドに移動したりすると検知は停止・中断します．</p>
+    </section>
+    <footer>無料試作版 · 位置情報は端末内で距離判定に使用</footer>
   </main>
   <script src="./app.js"></script>
 </body>
